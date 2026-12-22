@@ -5,7 +5,7 @@
 
 **From raw bank statements to meaningful financial insights.**
 
-![Architecture](docs/architecture-reference.webp)
+![Architecture](Untitled-2026-12-22-2255.png)
 
 *Reference architecture — AWS S3 · Databricks · Delta Lake · SQL Warehouse · Genie*
 
